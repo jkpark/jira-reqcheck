@@ -29,3 +29,9 @@ type Comment struct {
 type Author struct {
 	DisplayName string `json:"displayName"`
 }
+
+// SearchResults represents the response from a Jira search API
+type SearchResults struct {
+	Issues []JiraIssue `json:"issues"`
+	Total  int         `json:"total"`
+}

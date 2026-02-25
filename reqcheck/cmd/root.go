@@ -13,12 +13,9 @@ var rootCmd = &cobra.Command{
 	Long:  `reqcheck is a CLI tool to check requirements from Jira and GitHub PRs.`,
 }
 
-var jiraCmd = &cobra.Command{
+var JiraCmd = &cobra.Command{
 	Use:   "jira",
 	Short: "Manage Jira integration",
-	Run: func(cmd *cobra.Command, args []string) {
-		fmt.Println("해당 기능은 아직 구현 중입니다.")
-	},
 }
 
 var prCmd = &cobra.Command{
@@ -38,7 +35,7 @@ var checkCmd = &cobra.Command{
 }
 
 func init() {
-	rootCmd.AddCommand(jiraCmd)
+	rootCmd.AddCommand(JiraCmd)
 	rootCmd.AddCommand(prCmd)
 	rootCmd.AddCommand(checkCmd)
 }
